@@ -14,7 +14,7 @@ Visualisation de l'interface utilisateur finale et de l'affichage des résultats
 
 | Interface de Recherche Principale | Affichage des Résultats Détaillés |
 | :---: | :---: |
-| ![Interface de Recherche Principale](https://i.suar.me/vpr3L/l) | ![Détails de la fiche du médecin](https://via.placeholder.com/450x300.png?text=Fiche+Docteur+Detailee) |
+| ![Interface de Recherche Principale](https://i.suar.me/vpr3L/l) | ![Détails de la fiche du médecin](https://i.suar.me/XvM3J/l) |
 
 
 ## ✨ Fonctionnalités Essentielles
@@ -85,29 +85,3 @@ Ce projet est sous licence MIT. Les contributions et améliorations sont les bie
 
 * **Nom :** IMAD EDDINE BAKHALEK
 * **Université :** ENSA Fès - IDIA
-=======
-# 🩺 نظام البحث عن الأطباء (MERN Stack Doctor Search)
-
-مشروع بسيط ومُركّز يهدف إلى بناء نظام بحث فعال عن الأطباء باستخدام حزمة MERN (MongoDB, Express, React, Node.js). يوفر هذا النظام واجهة أمامية سريعة تسمح للمستخدمين بالبحث عن المتخصصين حسب الاسم، التخصص، المدينة، أو اسم المصحة/العيادة.
-
----
-
-## 🚀 الميزات الرئيسية
-
-* **حزمة MERN كاملة:** تطوير الواجهة الأمامية والخلفية باستخدام JavaScript الحديث.
-* **تصميم جذاب:** استخدام Tailwind CSS لتوفير واجهة مستخدم حديثة ومستجيبة (Responsive UI).
-* **بحث متقدم:** وظيفة بحث ديناميكية وغير حساسة لحالة الأحرف (Case-Insensitive) تتيح البحث في حقول متعددة (الاسم، التخصص، المدينة، المصحة، العنوان).
-* **توسع البيانات:** تخزين تفاصيل كاملة عن الأطباء تشمل اسم المصحة، العنوان، وأوقات العمل.
-
----
-
-## 🛠️ تقنيات المشروع
-
-| الجانب | التقنية | الغرض |
-| :--- | :--- | :--- |
-| **الواجهة الأمامية** | React.js | بناء واجهة المستخدم. |
-| **التصميم** | Tailwind CSS | تنسيق سريع وحديث. |
-| **الخادم الخلفي** | Node.js / Express.js | معالجة الطلبات ومنطق الخادم. |
-| **قاعدة البيانات** | MongoDB / Mongoose | تخزين بيانات الأطباء والتخصصات. |
-
----
